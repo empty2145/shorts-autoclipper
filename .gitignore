@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Runtime caches & generated outputs
+.cache/
+output/
+*.wav
+*.ass
+*.mp4
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
